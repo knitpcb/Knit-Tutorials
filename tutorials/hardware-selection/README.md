@@ -2,7 +2,7 @@
 
 # 给双探头温度记录仪选芯片
 
-[实机视频 · 07:43](https://github.com/superzhishao/Knit-Tutorials/releases/tag/v1.0.0)　·　[下载 MP4](https://github.com/superzhishao/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.mp4)　·　[下载完整资料包](https://github.com/superzhishao/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip)
+[实机视频 · 07:43](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.0.0)　·　[下载 MP4](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.mp4)　·　[下载完整资料包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip)
 
 产品经理想用两个探头分别测机柜的进风和出风温度。你需要在评审会上回答三个问题。
 

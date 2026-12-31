@@ -8,7 +8,7 @@
 
 从这句话出发，用 Knit 梳理验收条件、对比 TMP102 和 TMP117，再核对两版原理图，生成选型评审 PPT。打开图文教程即可复制六轮对话。
 
-[实机视频 · 07:43](https://github.com/superzhishao/Knit-Tutorials/releases/tag/v1.0.0)　·　[下载 MP4](https://github.com/superzhishao/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.mp4)　·　[下载完整资料包](https://github.com/superzhishao/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip)
+[实机视频 · 07:43](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.0.0)　·　[下载 MP4](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.mp4)　·　[下载完整资料包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip)
 
 [阅读图文教程](tutorials/hardware-selection/README.md) · [查看初审图](tutorials/hardware-selection/assets/DualProbe_RevA.png) · [查看修改稿](tutorials/hardware-selection/assets/DualProbe_RevB.png) · [下载评审 PPT](tutorials/hardware-selection/assets/DualProbe_TMP117_Selection_Review_v3.pptx)
 
