@@ -1,8 +1,23 @@
 # Knit 产品教程
 
-用 Knit 处理硬件开发中的具体任务。每篇都从新会话开始，附上实际提问、输入文件和可以检查的结果。
+从一条新的 Knit 会话开始，完成硬件工程师日常工作中的一项任务。每期都附实机视频、提问原文、输入文件和可检查的结果。
 
-## [硬件方案选型](tutorials/hardware-selection/README.md)
+| 期数 | 工作场景 | 实机视频 | 配套文件 |
+| --- | --- | --- | --- |
+| 02 | [BOM 缺货替代与器件兼容性分析](tutorials/bom-compatibility/README.md) | [发布页 · 07:04](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.1.0) | [完整离线包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.1.0/Knit-BOM-Compatibility.zip) |
+| 01 | [硬件方案选型](tutorials/hardware-selection/README.md) | [发布页 · 07:43](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.0.0) | [完整离线包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip) |
+
+## [第 2 期 · BOM 缺货替代与器件兼容性分析](tutorials/bom-compatibility/README.md)
+
+800 块采集板等着投产，稳压器缺货。BOM 里同一料号出现两次，到底要备多少颗？采购给了两颗同封装的备选，换成额定 1 A 的那颗，板子会更凉吗？
+
+从核对实装数量开始，上传局部原理图，对照三份 TI 手册。最后打开根据分析结果另行整理的 Excel 配套表，改一次板数，检查净需求和采购回复是否同步更新。
+
+[阅读图文教程](tutorials/bom-compatibility/README.md) · [下载 MP4](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.1.0/Knit-BOM-Compatibility.mp4) · [获取 BOM](tutorials/bom-compatibility/assets/BOM_RevC.xlsx) · [查看原理图](tutorials/bom-compatibility/assets/LDO_RevC.png) · [获取替代评估表](tutorials/bom-compatibility/assets/BOM_Review.xlsx)
+
+[![三款稳压器的额定电流对比](tutorials/bom-compatibility/assets/compare.jpg)](tutorials/bom-compatibility/README.md)
+
+## [第 1 期 · 硬件方案选型](tutorials/hardware-selection/README.md)
 
 机柜进风口和出风口各装一个温度探头。产品经理要求“误差别超过半度”。这个指标约束每个探头，还是两路相减后的温差？
 
@@ -14,4 +29,6 @@
 
 [![双探头温度记录仪的两版原理图中，U2 的地址脚接法和旁路电容发生了变化](tutorials/hardware-selection/assets/revision.jpg)](tutorials/hardware-selection/README.md)
 
-完整资料包包含中文配音视频、可按章节跳转的 HTML 教程、两版原理图和评审 PPT。解压后打开 HTML 即可使用。视频采用 AI 合成配音。
+---
+
+各期离线包均含视频、可按章节跳转的 HTML 教程和相应资料。完整解压后打开 HTML 即可使用。视频采用 AI 合成配音。
