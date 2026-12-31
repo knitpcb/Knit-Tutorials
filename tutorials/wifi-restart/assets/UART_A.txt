@@ -1,0 +1,11 @@
+W3 Rev A | ESP32-WROOM-32E | UART A
+模拟串口记录，非实测。A 组失败轮次，使用原 USB 供电线。
+采集端按启动顺序编号。串口记录与示波波形未同步。
+
+[采集端] Boot 01
+[APP] Application started
+[APP] Wi-Fi start
+Brownout detector was triggered
+
+[采集端] Boot 02
+[APP] Application started

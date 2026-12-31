@@ -4,8 +4,21 @@
 
 | 期数 | 工作场景 | 实机视频 | 配套文件 |
 | --- | --- | --- | --- |
+| 03 | [样机一启动 Wi-Fi 就重启，怎么查？](tutorials/wifi-restart/README.md) | [发布页 · 07:24](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.2.0) | [完整离线包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.2.0/Knit-WiFi-Restart.zip) |
 | 02 | [BOM 缺货替代与器件兼容性分析](tutorials/bom-compatibility/README.md) | [发布页 · 07:04](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.1.0) | [完整离线包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.1.0/Knit-BOM-Compatibility.zip) |
 | 01 | [硬件方案选型](tutorials/hardware-selection/README.md) | [发布页 · 07:43](https://github.com/knitpcb/Knit-Tutorials/releases/tag/v1.0.0) | [完整离线包](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.0.0/Knit-Hardware-Selection-zh-CN.zip) |
+
+## [第 3 期 · 样机一启动 Wi-Fi 就重启，怎么查？](tutorials/wifi-restart/README.md)
+
+万用表显示 3.3 V 正常，ESP32 样机却在启动 Wi-Fi 时偶发重启。把串口日志、电源原理图和两组波形交给 Knit，逐步缩小排查范围。
+
+使用原 USB 供电线的 A 组，20 次启动中有 7 次重启。仅换短粗供电线的 B 组，20 次启动中没有复现。两组波形记录的模组端最低电压分别为 2.62 V 和 3.19 V。换回原线后该怎么测，才能进一步区分线缆、接触和电源问题？
+
+本期为 Knit 客户端实录，样机、串口记录、波形和重启次数均为模拟数据，未进行实板测量。解压离线包后打开 HTML，可切换 A、B 两组波形，拖动游标查看同一时刻的两路电压。
+
+[阅读图文教程](tutorials/wifi-restart/README.md) · [下载 MP4](https://github.com/knitpcb/Knit-Tutorials/releases/download/v1.2.0/Knit-WiFi-Restart.mp4) · [查看原理图](tutorials/wifi-restart/assets/Power_RevA.png) · [查看排查记录](tutorials/wifi-restart/assets/Review.md)
+
+[![A 组模拟波形，上图为 J1 板端输入，下图为 U2 模组供电](tutorials/wifi-restart/assets/Scope_A.png)](tutorials/wifi-restart/README.md)
 
 ## [第 2 期 · BOM 缺货替代与器件兼容性分析](tutorials/bom-compatibility/README.md)
 
